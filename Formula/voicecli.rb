@@ -1,8 +1,8 @@
 class Voicecli < Formula
   desc "macOS native voice CLI for transcription and speech synthesis"
   homepage "https://github.com/acwilan/voicecli"
-  url "https://github.com/acwilan/voicecli/releases/download/v0.2.0/voicecli-macos.tar.gz"
-  sha256 "29e0deb4ed950dedd726f5cd419c2f0662d4c946b81b23e1671a42845f966135"
+  url "https://github.com/acwilan/voicecli/releases/download/v0.3.0/voicecli-macos.tar.gz"
+  sha256 "7094add01e6eb19c9adbe6f723a71d6ecd287561bd640669b5785a2ea0858f3f"
   license "MIT"
 
   depends_on :macos
